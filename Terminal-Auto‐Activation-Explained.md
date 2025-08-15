@@ -77,3 +77,31 @@ For full details on how shell startup activation is implemented (including scrip
    ...
    # <<< vscode python
 3. If the snippet is missing, open the shell in VS Code, set the auto-activation type to Command Shell Startup, and reload the window to 
+
+**Command Prompt**
+1. Open Registry Editor and navigate to: `HKEY_CURRENT_USER\Software\Microsoft\Command Processor`
+2. Look for the `autorun` value — it should point to a `.bat` file used for activation.
+3. If missing, open a **cmd** terminal in VS Code, set the auto-activation type to **Command Shell Startup**, and reload the window to trigger injection.
+
+For full details on how shell startup activation is implemented (including script examples for each shell type), see the **[Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation)**.
+
+---
+
+## List of information to include in a bug report
+
+- **Shell type** (Bash, Zsh, PowerShell, Command Prompt, Fish)
+- **OS** (Windows/macOS/Linux)
+- **Environment type** (venv, Conda, Pipenv, etc.)
+- **Auto-Activation Type setting value** (Command / Command Shell Startup / Off)
+- **Expected behavior**
+- **Actual behavior**
+- **If Command mode:**
+  - Activation command injected by VS Code
+  - Activation command that works outside VS Code
+- **If Command Shell Startup mode:**
+  - For Bash/Zsh/Fish/PowerShell: Is the snippet with `# >>> vscode python` present in the profile file?
+    - Profile file path
+  - For Command Prompt: Is `autorun` registry value present?
+    - Path in `autorun` value
+- Whether the issue happens in *only one shell* or *multiple shells*
+- Whether it reproduces after **Reload Window** and opening a **fresh terminal**
