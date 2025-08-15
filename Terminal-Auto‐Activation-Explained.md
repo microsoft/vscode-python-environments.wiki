@@ -1,7 +1,7 @@
-# Terminal Auto-Activation Type — Python Environments Extension
+**Setting:** *Terminal Auto-Activation Type*
 
-## What this setting controls
-**Setting:** *Terminal Auto-Activation Type*  
+**Id:** `python-envs.terminal.autoActivationType` 
+
 **Purpose:** Controls **how** the Python Environments extension activates the selected Python environment when a new terminal is created in VS Code.
 
 When auto-activation is enabled, the extension ensures `python`, `pip`, and related tools resolve to the interpreter in your chosen environment without requiring you to run activation commands manually.
@@ -58,7 +58,7 @@ When auto-activation is enabled, the extension ensures `python`, `pip`, and rela
   # version: 0.1.0
   ...
   # <<< vscode python
--Once set, any terminal of that type opened in VS Code will have the environment active immediately.
+- Once set, any terminal of that type opened in VS Code will have the environment active immediately.
 - If at any time you want to remove these changes, run `Python Envs: Revert Shell Startup Script Changes` from the Command Palette.
 
 For full details on how shell startup activation is implemented (including script examples for each shell type), see the [Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation).
@@ -83,11 +83,11 @@ For full details on how shell startup activation is implemented (including scrip
 2. Look for the `autorun` value — it should point to a `.bat` file used for activation.
 3. If missing, open a **cmd** terminal in VS Code, set the auto-activation type to **Command Shell Startup**, and reload the window to trigger injection.
 
-For full details on how shell startup activation is implemented (including script examples for each shell type), see the **[Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation)**.
-
+---
+appendix:
 ---
 
-## List of information to include in a bug report
+**Information to include in a bug report**
 
 - **Shell type** (Bash, Zsh, PowerShell, Command Prompt, Fish)
 - **OS** (Windows/macOS/Linux)
