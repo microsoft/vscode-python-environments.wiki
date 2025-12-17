@@ -15,6 +15,7 @@ When auto-activation is enabled, the extension ensures `python`, `pip`, and rela
   *Why default?* This is the most reliable and easiest to set up across shells because it doesn’t require modifying profile files or registry state.
 
 - **Command Shell Startup**  *(Will be the default once environment extension is rolled out fully to all of Python extension users)*
+
   Activates your terminal without needing to send visual activation command in terminal. Meaning, terminal would be activated on creation. 
 When shell integration is enabled and properly injected, we activate by running the activate hooks from VS Code's shell integration script.
 If shell (such as cmd), does not support VS Code terminal shell integration, we prompt user for the modification of profile scripts in order to make this auto-activation to be effective and your prompt to be changed accordingly on terminal creation.
