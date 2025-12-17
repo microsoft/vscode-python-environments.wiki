@@ -12,13 +12,13 @@ When auto-activation is enabled, the extension ensures `python`, `pip`, and rela
 
 - **Command** *(default at the moment)*  
   Runs the environment’s **activation command in the terminal right after it opens**.  
-  *Why default?* This is the most reliable and easiest to set up across shells because it doesn’t require modifying profile files or registry state.
 
 - **Command Shell Startup**  *(Will be the default once environment extension is rolled out fully to all of Python extension users)*
 
   Activates your terminal without needing to send visual activation command in terminal. Meaning, terminal would be activated on creation. 
-When shell integration is enabled and properly injected, we activate by running the activate hooks from VS Code's shell integration script.
-If shell (such as cmd), does not support VS Code terminal shell integration, we prompt user for the modification of profile scripts in order to make this auto-activation to be effective and your prompt to be changed accordingly on terminal creation.
+This is the recommended activation type to get Copilot terminal activated properly.
+
+
 
 If you would like to revert all of the changes Python environment extension has made to your profile scripts, please run command `python-envs.terminal.revertStartupScriptChanges` 
 
@@ -52,9 +52,11 @@ If you would like to revert all of the changes Python environment extension has 
 ## 2) Command Shell Startup
 
 ### How it works
-- The extension modifies your shell’s startup configuration so the environment is activated automatically **before** any commands run.
+- The extension contributes environment variables which contains activate command specific to your environment and platform.
 - Implementation differs by shell:
-  - **Bash, Zsh, Fish, PowerShell** → Adds a snippet to the shell’s profile file.
+  - **Bash, Zsh, Fish, PowerShell** → When shell integration is enabled and properly injected, we activate by running the activate hooks from VS Code's shell integration script.
+In remote scenarios or for shells that do not support terminal shell integration, we prompt user for the modification of profile scripts or `autorun` entry in order to make this auto-activation to be effective and your prompt to be changed accordingly on terminal creation. 
+
   - **Command Prompt (`cmd.exe`)** → Sets a Windows Registry `autorun` entry that runs a `.bat` script on shell start.
 - Injected scripts will include comment markers like:
   ```bash
