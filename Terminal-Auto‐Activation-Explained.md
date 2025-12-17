@@ -67,7 +67,7 @@ In remote scenarios or for shells that do not support terminal shell integration
 - Once set, any terminal of that type opened in VS Code will have the environment active immediately.
 - If at any time you want to remove these changes, run `Python Envs: Revert Shell Startup Script Changes` from the Command Palette.
 
-For full details on how shell startup activation is implemented (including script examples for each shell type), see the [Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation).
+For full details on how shell startup activation is implemented (including script examples for each shell type), see the (Maybe outdated, TODO: @anthonykim1 to update) [Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation).
 
 ### Why choose this
 - Recommended for **Copilot** when they run commands in a new terminal and need the environment to be active *before* the first command executes.
