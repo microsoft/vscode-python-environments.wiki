@@ -38,10 +38,10 @@ If you would like to revert all of the changes Python environment extension has 
 - After the command runs, `python` resolves to your selected environment.
 
 ### How to debug Command mode
-1. Open a new terminal in VS Code — you should see the activation command injected automatically at the top.
+1. Open a new terminal in VS Code — you should see the activation command executed automatically at the top.
 2. Determine the correct activation command by activating your environment manually outside of VS Code (using the correct command for your shell, OS, and environment type).
 3. Compare:
-   - The **command VS Code injected**
+   - The **command VS Code executed**
    - The **command that works** outside VS Code
 4. If they differ:
    - Report the mismatch, **or**
