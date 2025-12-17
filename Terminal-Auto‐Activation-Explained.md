@@ -30,7 +30,7 @@ If you would like to revert all of the changes Python environment extension has 
 ## 1) Command *(default)*
 
 ### How it works
-- When you open a new terminal in VS Code, the extension injects and runs the activation command in that terminal session.
+- When you open a new terminal in VS Code, the extension runs the activation command in that terminal session.
 - The exact activation command depends on:
   - Your **shell type** (e.g., Bash, Zsh, PowerShell, Command Prompt)
   - Your **OS type** (Windows, macOS, Linux)
