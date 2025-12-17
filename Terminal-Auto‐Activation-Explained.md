@@ -70,19 +70,9 @@ In remote scenarios or for shells that do not support terminal shell integration
 For full details on how shell startup activation is implemented (including script examples for each shell type), see the [Shell Startup Activation section of the README](https://github.com/microsoft/vscode-python-environments?tab=readme-ov-file#shell-startup-activation).
 
 ### Why choose this
-- Required for **Tasks** or **Copilot** when they run commands in a new terminal and need the environment to be active *before* the first command executes.
+- Recommended for **Copilot** when they run commands in a new terminal and need the environment to be active *before* the first command executes.
 
-### How to debug Shell Startup mode
-
-**Bash/Zsh/Fish/PowerShell**
-1. Open a new terminal in VS Code — the environment should be active immediately.
-2. Open your shell’s profile file and confirm the injected snippet is present (look for the comment markers shown below).
-   ```bash
-   # >>> vscode python
-   # version: 0.1.0
-   ...
-   # <<< vscode python
-3. If the snippet is missing, open the shell in VS Code, set the auto-activation type to Command Shell Startup, and reload the window to 
+### How to debug Shell Startup
 
 **Command Prompt**
 1. Open Registry Editor and navigate to: `HKEY_CURRENT_USER\Software\Microsoft\Command Processor`
@@ -105,9 +95,12 @@ appendix:
   - Activation command injected by VS Code
   - Activation command that works outside VS Code
 - **If Command Shell Startup mode:**
+  - Is `terminal.integrated.shellIntegration.enabled` set to true? 
+  - What is the quality of your shell integration? This should be visible when you hover over terminal tab, it should be either Rich, Basic, or None.
+  - Are you on remote scenario, if so, what is your setup?
   - For Bash/Zsh/Fish/PowerShell: Is the snippet with `# >>> vscode python` present in the profile file?
     - Profile file path
   - For Command Prompt: Is `autorun` registry value present?
     - Path in `autorun` value
 - Whether the issue happens in *only one shell* or *multiple shells*
-- Whether it reproduces after **Reload Window** and opening a **fresh terminal**
+- Whether it reproduces after **Reload Window** and opening a **fresh terminal** or restarting VS Code?
