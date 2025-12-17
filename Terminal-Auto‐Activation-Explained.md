@@ -20,6 +20,8 @@ When auto-activation is enabled, the extension ensures `python`, `pip`, and rela
 When shell integration is enabled and properly injected, we activate by running the activate hooks from VS Code's shell integration script.
 If shell (such as cmd), does not support VS Code terminal shell integration, we prompt user for the modification of profile scripts in order to make this auto-activation to be effective and your prompt to be changed accordingly on terminal creation.
 
+If you would like to revert all of the changes Python environment extension has made to your profile scripts, please run command `python-envs.terminal.revertStartupScriptChanges` 
+
 - **Off**  
   Disables automatic activation entirely.
 
