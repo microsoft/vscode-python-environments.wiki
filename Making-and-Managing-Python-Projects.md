@@ -331,9 +331,3 @@ my-workspace/
 - Ensure you have write access to the workspace folder
 - Check if settings are being overridden at a higher scope (User vs. Workspace)
 - For multi-root workspaces, verify the `.code-workspace` file is being saved
-
-## Related Resources
-
-- [Environment Management](../README.md#environment-management): Learn about creating and managing Python environments
-- [Package Management](../README.md#package-management): Learn how to install and manage packages
-- [Projects API Reference](projects-api-reference.md): Technical reference for extension authors
