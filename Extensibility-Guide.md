@@ -24,7 +24,7 @@ The extension has a pluggable architecture built around three main concepts:
 
 ```
 ┌─────────────────────────────────────────────────────────────┐
-│                     Python Sidebar UI                        │
+│                     Python Sidebar UI                       │
 │  ┌─────────────────────┐  ┌────────────────────────────┐    │
 │  │   Python Projects   │  │   Environment Managers     │    │
 │  └─────────────────────┘  └────────────────────────────┘    │
@@ -32,9 +32,9 @@ The extension has a pluggable architecture built around three main concepts:
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────────┐
-│                   Python Environments API                    │
+│                   Python Environments API                   │
 │  ┌──────────────────┐ ┌──────────────────┐ ┌─────────────┐  │
-│  │EnvironmentManager│ │  PackageManager  │ │ProjectCreator│  │
+│  │EnvironmentManager│ │  PackageManager  │ │ProjectCreator│ │
 │  └──────────────────┘ └──────────────────┘ └─────────────┘  │
 └─────────────────────────────────────────────────────────────┘
                               │
