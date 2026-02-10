@@ -138,6 +138,13 @@ Environment managers control how Python environments are created and discovered:
 | `pipenv` | Pipenv-managed environments |
 | `system` | System-installed Python interpreters |
 
+
+### How environments are discovered
+
+The extension automatically searches for virtual environments in specific locations. By default, venv environments are discovered in `./**/.venv` (any `.venv` folder within your workspace). You can customize these search paths using the `python-envs.venv.searchPaths` setting.
+
+When you add a project, its folder is automatically added to the environment search path. This means environments inside project folders (e.g., `my-project/.venv`) will be discovered automatically. You may need to reload VS Code after adding new projects for all environments to appear.
+
 ### Package managers
 
 Package managers control how packages are installed in environments:
