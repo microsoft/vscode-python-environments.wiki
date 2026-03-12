@@ -33,17 +33,15 @@ This page outlines how to file a bug on the Python Environments extension.
 
 After collecting logs, you can set the log level back to `Info` (or your preferred level).
 
-#### Environment discovery diagnostics (Python Environment Tool)
+### Environment Discovery Diagnostics (Python Environment Tool)
 
 If you are experiencing interpreter discovery issues or long stalls during environment detection, it is extremely helpful for us to see the output of the Python Environment Tool (PET). Please run the tool and include the output in your issue:
 
-1. Open VS Code
-1. Press `Ctrl/Cmd + Shift + P`
 1. Run `Python: Run Python Environment Tool (PET) in Terminal...`
-1. When prompted, choose `Search all`
-1. Wait until the tool finishes and a terminal called `Python Environment Tool` appears
-1. Copy everything printed in that terminal
-1. Paste it into the GitHub issue or attach it as a .txt file
+2. When prompted, choose `Search all`
+3. Wait until the tool finishes and a terminal called `Python Environment Tool` appears
+4. Copy everything printed in that terminal
+5. Paste it into the GitHub issue or attach it as a .txt file 
 
 This output shows:
 * Which environments VS Code detected
